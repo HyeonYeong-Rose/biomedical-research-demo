@@ -1,0 +1,22 @@
+{
+  "id": "vlm-sycophancy-cxr-report-conflict",
+  "title": "Uncertainty, Not Concealment: A Mechanistic Reappraisal of Sycophancy in Vision-Language Models",
+  "authors": [
+    "Mohamed I. Eldagla",
+    "Zeyad H. ElShafei",
+    "Ahmed M. Anter"
+  ],
+  "venue": "NeurIPS",
+  "year": 2026,
+  "source": "arXiv",
+  "url": "http://arxiv.org/abs/2611.10297v2",
+  "abstract": "Vision-language models (VLMs) in medical retrieval-augmented generation must be able to say when a retrieved report contradicts the X-ray, so understanding whether they can detect such conflicts is important for safe deployment. The sycophancy mask hypothesis holds that these models internally detect conflicts but refuse to report them, concealing a detected contradiction. We introduce a three-part diagnostic that separates concealment from uncertainty: representation probing, activation steering, and two-way forced choice. Across four instruction-tuned VLMs on chest X-rays, we confirm behavioral suppression of contradiction and find that a linear probe separates matched from mismatched inputs, beyond what a simple CLIP model achieves. Steering the learned conflict direction never elicits contradiction, and forcing a binary choice does not recover one; instead, cross-modal attention to the image drops on mismatched pairs. We conclude that these models fail to contradict because the mismatch registers as hedged, gated uncertainty rather than concealed knowledge, calling for re-grounding and uncertainty surfacing. Code is available at https://github.com/mohamed-eldagla/Uncertainty-Not-Concealment/.",
+  "axes": [
+    "보고서-영상 불일치",
+    "불확실성 표시"
+  ],
+  "takeaway": "흉부 X선에서 검색된 보고서가 영상과 모순될 때 VLM이 모순을 숨기는 것이 아니라 불확실성으로 처리하며, 이미지에 대한 교차 주의가 줄어든다고 보고한다.",
+  "relevance": "우리 코호트는 판독 상태가 final 76건, preliminary 68건, addendum 70건, amended 58건으로 섞여 있어 보고서 내용이 서로 달라지는 상황이 실제로 존재함을 시사합니다. 5개 기관, PA 184건/AP 88건의 다양한 촬영 조건에서 영상-보고서 쌍이 확보되어 있습니다.",
+  "caveat": "우리 데이터에는 의도적으로 모순된 보고서가 없고 합성 데이터라 VLM의 모순 탐지 능력이나 내부 표현을 검증할 수 없습니다. 판독 상태 차이가 영상과의 불일치를 뜻하는지도 확인되지 않았습니다.",
+  "check": "amended/addendum 보고서처럼 초기 판독과 달라진 내용을 VLM이 영상 근거로 구분해 불확실성으로 표시하는지 검증할 수 있는가?"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "corlip-radiology-clip-contrastive-targets",
+  "title": "Rethinking Contrastive Targets in Radiology Language-Image Pretraining",
+  "authors": [
+    "Yunhe Gao",
+    "Ashwin Kumar",
+    "Jiaming Liu",
+    "Chong Wang",
+    "Maya Varma",
+    "Fuying Wang",
+    "Stefania L. Moroianu",
+    "Louisa Fay",
+    "Sergios Gatidis",
+    "Akshay S. Chaudhari",
+    "Curtis Langlotz"
+  ],
+  "venue": "NeurIPS",
+  "year": 2026,
+  "source": "arXiv",
+  "url": "http://arxiv.org/abs/2611.24016v1",
+  "abstract": "CLIP-style contrastive image-text pretraining is widely used in radiology data, where each image is paired with one report and every other report in the batch is treated as a negative. Under this recipe, two failures appear, neither of which is systematically addressed by existing contrastive learning theory: zero-shot evaluation peaks then degrades while training loss keeps decreasing, and training fails to learn from large batches. We hypothesize the cause is structural rather than radiology-specific: many unpaired reports share clinical findings with a given image, so CLIP's paired-identity target is systematically biased, not merely noisy. To test this, we construct CLEVR-Radiology, a synthetic testbed that preserves only this overlapping-fact structure and reproduces both failures. With evidence that the structure is sufficient to reproduce the failures, we develop a target-misspecification theory that explains both failures from a single deterministic gradient bias amplified by batch size, and use it to motivate a minimal compatibility-based correction, CorLIP: text is treated as positive whenever its clinical assertions agree with the image, with no architecture changes. Beyond benchmark improvements, CorLIP largely removes the post-peak degradation, makes large-batch training succeed where it previously collapsed, substantially amplifies the gains from more data, and is the only configuration that remains stable up to B=2048. The correction transfers from chest X-ray to 3D CT modalities.",
+  "axes": [
+    "보고서-영상 소견 중복",
+    "다중 라벨 소견"
+  ],
+  "takeaway": "방사선 CLIP 사전학습에서 같은 소견을 공유하는 다른 보고서를 음성으로 취급하는 것이 구조적 편향이며, 소견 일치 기반 양성 정의(CorLIP)가 성능 저하와 대배치 학습 실패를 줄인다고 보고한다.",
+  "relevance": "우리 코호트 272건 중 127건(약 47%)이 이상 소견을 갖고 이 중 50건은 복수 소견 라벨이며, 145건(약 53%)은 정상 소견이라 같은 소견을 공유하는 서로 다른 보고서가 흔한 구성입니다. 모든 건에 판독문과 임상정보 텍스트가 있어 영상-보고서 쌍 구조를 그대로 점검해 볼 수 있습니다.",
+  "caveat": "272건 전부 합성 데이터로 표시된 소규모 코호트라 사전학습 효과나 대배치 안정성을 확인할 수 없고, 논문의 결과는 임상 코호트 판독이 아닌 벤치마크 지표입니다.",
+  "check": "정상 소견이 절반 이상인 데이터에서 '같은 소견 = 양성' 보정이 드문 소견(Nodule, Pneumothorax 등)의 표현을 오히려 희석하지 않는지 하위 소견별 결과를 확인할 수 있는가?"
+}
