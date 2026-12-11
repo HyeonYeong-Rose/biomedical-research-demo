@@ -1,0 +1,25 @@
+{
+  "id": "radxai-verifiable-vlm-reasoning",
+  "title": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
+  "authors": [
+    "Shahira K. C.",
+    "Abhimanyu Prajapati",
+    "Sai Jagarlamudi",
+    "Sagar Bisht",
+    "Koleti Yashwanth Chowdary",
+    "C. Krishna Mohan"
+  ],
+  "venue": "NeurIPS",
+  "year": 2026,
+  "source": "arXiv",
+  "url": "http://arxiv.org/abs/2612.14150v2",
+  "abstract": "Vision Language Models (VLMs) have extensive clinical applications, resulting in an increasing demand for medical VLMs. Despite their promising results, VLMs are susceptible to hallucinations that are clinically dangerous and poorly captured by text generation metrics. Retrieval augmented generation (RAG) helps in reducing hallucinations by incorporating relevant external knowledge during the autoregressive generation process. In this work, we use Visual RAG (VRAG) on the CheXpert Plus corpus with LLaVA 1.5-7B as the backbone, and measure hallucination directly through a controlled probing protocol. This framework takes an X-ray image as input to perform visual question answering (VQA) and medical report generation alongside mitigating hallucinations in the VLMs. LLaVA is first finetuned on frontal chest X-ray images paired with their raw reports, and then trained for VRAG. VQA test pairs are automatically constructed from the radiology reports, and three models are evaluated: a base model, a domain adapted model, and a VRAG finetuned model. All are evaluated under three retrieval conditions: no retrieval, VRAG retrieval, and a random-retrieval control. On CheXpert Plus, V-RAG finetuning with retrieval raises finding level precision from 0.549 to 0.844 and MCC from +0.159 to +0.472, corresponding to a reduction in the hallucination rate from 45.1% to 15.6%; the ordering no-retrieval < random < VRAG holds for both trained models on CheXpert Plus, MIMIC-CXR and IU X-Ray datasets. We found that retrieval relevance with visual grounding drives hallucination reduction. The generated reports are further grounded visually using MAIRA-2, which localizes the image region of each finding so that human evaluators can verify the reports in an interactive application we developed. We further use Reinforcement Learning with Verifiable Reward (RLVR) to reason about when retrieval is worth invoking.",
+  "axes": [
+    "환각 억제",
+    "근거 기반 판독문 생성"
+  ],
+  "takeaway": "시각 검색 증강(V-RAG) 미세조정으로 흉부 X선 VQA의 환각률이 45.1%에서 15.6%로 감소했고, 소견 수준 정밀도는 0.549에서 0.844로 올랐다.",
+  "relevance": "우리 코호트는 272건의 흉부 X선(고유 환자 153명)이며 전 건에 영상과 판독문이 짝지어져 있어 이 논문의 영상-판독문 기반 VQA 구성 방식을 그대로 적용해 볼 수 있습니다. 정상 소견이 145건(약 53%)이고 나머지에 Infiltration, Atelectasis, Effusion 등 다양한 이상 소견이 섞여 있어 환각을 평가할 대조 구성이 가능합니다.",
+  "caveat": "CheXpert Plus 등 대규모 공개 데이터 기반 결과이며 환자 임상 성과나 판독의 reader study는 아닙니다. 272건 규모의 우리 데이터로는 검색 코퍼스 효과나 환각률 개선을 재현·검증할 수 없습니다.",
+  "check": "검색 증강이 드문 소견(Nodule, Pneumothorax 등 한 자릿수 건수) 에서도 환각을 줄이는지, 아니면 흔한 소견에 편중되는지 확인할 수 있는가?"
+}
