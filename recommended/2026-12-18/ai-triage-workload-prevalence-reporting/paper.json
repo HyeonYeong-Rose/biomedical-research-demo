@@ -1,0 +1,21 @@
+{
+  "id": "ai-triage-workload-prevalence-reporting",
+  "title": "Workload saved by AI triage and rule-out tools: a cross-domain analysis and prevalence-anchored reporting standard",
+  "authors": [
+    "Koichiro Yuji",
+    "Wakako Yuji"
+  ],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03711-1",
+  "abstract": "AI triage and rule-out tools remove cases from human review but report the resulting offload in incompatible currencies. Harmonising five tools across four clinical domains, we separate safe offload (19.6–67.9 evaluations averted per 100 processed) from false-negative offload, the cases wrongly removed, which made up 0–5.9% of everything removed (none observed in one tool) and is reported inconsistently. We propose a prevalence-anchored, safety-paired reporting standard.",
+  "axes": [
+    "유병률과 안전성",
+    "기관 간 일반화"
+  ],
+  "takeaway": "AI 트리아지·룰아웃 도구는 100건당 19.6–67.9건의 평가를 줄였지만, 잘못 제외된 위음성이 제외 건수의 0–5.9%를 차지해 유병률 기준·안전성 병기 보고가 필요하다는 주장입니다.",
+  "relevance": "우리 코호트 272건 중 145건(53.3%)이 'No Finding'이어서 룰아웃 도구의 업무 절감 여지가 큰 구성입니다. 반대로 이상 소견 127건 중 복수 라벨이 50건이라 위음성 비용이 큰 사례가 가볍지 않게 섞여 있습니다. 유병률에 따라 절감량이 달라진다는 논문의 논지를 그대로 점검해 볼 수 있습니다.",
+  "caveat": "우리 데이터에는 AI 도구의 판독 결과나 실제 워크플로 시간이 없어 절감량과 위음성률을 직접 측정할 수 없습니다. 논문의 다섯 도구도 흉부 X선 중심이 아닙니다.",
+  "check": "53% 정상 유병률에서 위음성 비율 1% 미만을 목표로 할 때, 기관별(5곳) 유병률 차이가 안전 절감량에 얼마나 영향을 주는가?"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "pacs-ai-open-platform-deployment",
+  "title": "Lessons learned from deploying imaging AI with the open PACS-AI platform",
+  "authors": [
+    "Samuel Kadoury",
+    "Julie G. Hussin",
+    "Pascal Thériault-Lauzier",
+    "Laurent Létourneau‐Guillon",
+    "Rob Lewis",
+    "Adam McArthur",
+    "Gordon J. Harris",
+    "Houda Bahig",
+    "Pierre-Luc Déziel",
+    "Jay Kshirsagar",
+    "Jacob L. Jaremko",
+    "Julien Cohen‐Adad"
+  ],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03577-3",
+  "abstract": "We describe imaging-AI deployment across six institutions using PACS-AI, an open, self-hosted platform. Integration, resource planning and feedback capture remain constraints alongside model validation. At one center, nine angiography models ran in the background, with expected finite quantitative outputs present in 7360 of 7875 model jobs (93.5%) across 2743 studies. Publishing model-specific readiness and distinguishing operational feasibility from clinical authorization are governance practices; effects on patient outcomes remain unestablished.",
+  "axes": [
+    "기관 간 일반화",
+    "유병률과 안전성"
+  ],
+  "takeaway": "오픈 PACS-AI 플랫폼으로 6개 기관에 영상 AI를 배포한 결과, 모델 검증 못지않게 통합·자원 계획·피드백 수집이 제약이며 한 센터에서 2743건 중 모델 작업의 93.5%가 정상 산출을 냈다고 보고합니다.",
+  "relevance": "우리 코호트는 5개 기관(INST01–05, 48–62건씩)과 9종 장비에서 온 영상으로, 기관·장비 이질성이 실제로 존재합니다. 영상 크기와 픽셀 간격(0.139–0.194)도 일정하지 않아 배포 단계의 입력 검증 이슈와 맞닿습니다.",
+  "caveat": "이 논문은 운영 타당성 보고이며 환자 결과나 진단 성능은 다루지 않습니다. 또한 혈관조영 모델 중심이라 흉부 X선에서의 결과를 확인해 줄 수 없습니다.",
+  "check": "기관·장비별 픽셀 간격과 해상도 차이로 인한 입력 검증 실패는 어느 정도이며, 모델 준비도를 기관별로 어떻게 공개할 것인가?"
+}

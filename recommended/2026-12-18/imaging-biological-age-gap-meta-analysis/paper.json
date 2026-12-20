@@ -1,0 +1,29 @@
+{
+  "id": "imaging-biological-age-gap-meta-analysis",
+  "title": "Imaging-based biological age gap and risk of mortality and incident diseases: a systematic review and meta-analysis",
+  "authors": [
+    "Shuangyu Li",
+    "Boyi Wang",
+    "Enuo CUI",
+    "Danyang Zhang",
+    "Lijun Jin",
+    "Huan Wang",
+    "Yan Zhang",
+    "Wei Li",
+    "沙宪政",
+    "Juan Su",
+    "Xiran Jiang"
+  ],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03472-x",
+  "abstract": "Artificial intelligence-derived imaging ageing clocks enable estimation of biological ageing from medical images. Yet meta-analytic quantification of the associations between imaging age gaps and both mortality and incident age-related diseases across multiple organs remains lacking. This study synthesised 40 eligible reports, of which 21 contributed to the meta-analysis. Meta-analyses showed that each 5-year increase in imaging age gap was associated with a higher hazard of all-cause mortality (HR 1.31, 95% CI 1.19–1.44), although heterogeneity was substantial (I ² = 96.3%), with organ type and sample size contributing to heterogeneity. For cancer-specific mortality, the pooled HR was 1.06 (95% CI 0.96–1.18). Higher imaging age gaps were associated with incident dementia, stroke, heart failure, diabetes and hypertension, but not Parkinson’s disease. Imaging age gaps may support non-invasive risk stratification and long-term health management, but clinical translation requires standardisation, diverse external validation, interpretability, and evidence of clinical utility and equity.",
+  "axes": [
+    "영상 기반 위험 층화"
+  ],
+  "takeaway": "영상 기반 생물학적 연령 격차가 5년 증가할 때마다 전체 사망 위험이 높아지며(HR 1.31, 95% CI 1.19–1.44) 이질성이 매우 크다(I²=96.3%)는 메타분석입니다.",
+  "relevance": "우리 코호트는 9–87세, 평균 약 50세로 성인 전 연령대를 포괄하며 AP/PA 촬영이 섞여 있어(AP 88건, PA 184건) 영상 연령 추정에 필요한 연령·촬영 변동이 있습니다. 시점 추적도 최대 63회까지 있어 종단 분석 가능성을 가늠해 볼 수 있습니다.",
+  "caveat": "우리 데이터에는 사망·질병 발생 결과가 없어 연령 격차와 예후의 연관을 검증할 수 없습니다. 메타분석의 이질성이 매우 커서 풀링 HR을 그대로 적용하기도 어렵습니다.",
+  "check": "AP와 PA 촬영 차이가 흉부 X선 연령 추정의 오차를 얼마나 키우며, 우리 코호트에서 연령 격차를 산출할 만한 추적 길이가 충분한가?"
+}
