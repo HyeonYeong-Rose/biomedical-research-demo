@@ -1,0 +1,15 @@
+{
+  "id": "evidence-withdrawal-medical-vlm",
+  "title": "What Remains After Retraction? Evidence Withdrawal in Medical VLMs",
+  "authors": ["Avinash Goutham Aluguvelly"],
+  "venue": "NeurIPS",
+  "year": 2026,
+  "source": "arXiv",
+  "url": "http://arxiv.org/abs/2612.11284v1",
+  "abstract": "Multimodal models deployed in clinical workflows accumulate context across a conversation, and some of that context is later invalidated. We study whether an explicit withdrawal of invalidated evidence returns a vision-language model to the behaviour it shows without that evidence. Using chest radiography as the test bed, we evaluate four models (Qwen2.5-VL-7B, MedGemma-4B, GPT-4.1, GPT-5.5) on 388 VinDr-CXR images under seven conversation conditions. Each model first reads an image with a referral note that contradicts the reference label, then receives an explicit withdrawal of that note. Relative to an image-only read, failure after withdrawal is higher in every model, by +8.4 to +53.1 percentage points; a neutral second turn without a note produces no such gap, and the post-withdrawal answer matches the model's own image-only answer on only 35 to 86% of answers. The residual failure takes different forms: the two open models continue to assert the withdrawn claim, GPT-4.1 predominantly answers uncertain rather than repeating it, and GPT-5.5 recovers most but not all cases. A control that withdraws a note consistent with the reference label separates persistence from over-correction and reverses the ranking of two models. A factorial follow-up removes the note text and the model's own prior answer independently. Retaining the prior answer while deleting the note keeps failure far above the image-only baseline in all three models tested; the markers alter the transcript, and for GPT-4.1 the effect size depends on their wording, so this decomposition is suggestive. In these transcripts, deleting the text of invalidated evidence was not enough to withdraw it. All results are agreement with dataset labels in a controlled stress test, not clinical validation.",
+  "axes": ["판독 맥락 오염", "환각과 신뢰성"],
+  "takeaway": "흉부 X선에서 잘못된 의뢰 정보를 명시적으로 철회해도, 평가한 네 모델 모두 영상만 읽을 때보다 실패가 8.4~53.1%p 많았습니다.",
+  "relevance": "우리 코호트는 272건 전부에 임상 정보와 판독문이 있고, 판독 상태가 addendum 70건, amended 58건으로 수정 이력이 있는 건이 128건입니다. 정정 전 정보가 모델 맥락에 남는 상황을 점검할 근거가 됩니다.",
+  "caveat": "우리 데이터는 합성이며, 판독 상태만으로는 무엇이 정정되었는지 알 수 없습니다. 실제 진료에서의 오류율은 확인할 수 없습니다.",
+  "check": "흉수나 기흉처럼 우리에게 있는 소견에서, 상반된 의뢰 정보를 철회한 뒤에도 답이 영상 단독 판독과 달라지는가?"
+}

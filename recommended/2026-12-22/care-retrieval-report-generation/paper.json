@@ -1,0 +1,15 @@
+{
+  "id": "care-retrieval-report-generation",
+  "title": "CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation",
+  "authors": ["Jintao Zhu", "Yi Gu", "Jiaxin Ma"],
+  "venue": "MICCAI",
+  "year": 2026,
+  "source": "arXiv",
+  "url": "http://arxiv.org/abs/2612.05878v1",
+  "abstract": "Automatic radiology report generation has the potential to assist radiologists by providing preliminary clinical descriptions. Despite recent progress in medical vision-language models, generated reports often contain factual inconsistencies and repetitive templated findings, indicating weak grounding to image evidence. Retrieval-augmented generation (RAG) improves grounding by conditioning on prior reports; however, existing end-to-end optimization suffers from representation inconsistency, as actively updated query representations diverge from stale historical keys. This mismatch destabilizes the retrieval space and disrupts supervision. We propose CARE (Clinically Aligned Retrieval Evidence), a multimodal framework introducing temporally coherent retrieval supervision. CARE maintains a shared memory queue populated by a slowly evolving momentum key encoder to ensure a stable representation space. We further introduce a disease-aware alignment objective that enforces diagnostic agreement between input images and retrieved reports to guide generation. Trained on IU-Xray and evaluated on the unseen MIMIC-CXR-RRG dataset, CARE significantly improves report quality. It nearly doubles clinical entity extraction performance in training-free adaptation settings and substantially reduces repetitive report collapse across multiple backbones. The source code is available at: https://github.com/Levii-zhu/CARE",
+  "axes": ["판독문 생성", "환각과 신뢰성"],
+  "takeaway": "질환 정렬을 반영한 검색 증강 방식이 IU-Xray로 학습한 모델의 미학습 데이터(MIMIC-CXR) 판독문 품질을 높였다고 보고합니다.",
+  "relevance": "우리 코호트는 영상 272건 모두에 판독문이 있고 5개 기관(기관당 48~62건)에서 왔습니다. 정상(No Finding)이 145건(53%)이라 정상 판독문 반복 생성 문제를 점검해 볼 수 있습니다.",
+  "caveat": "논문은 공개 데이터셋 결과이며, 우리 판독문은 한국어가 섞인 합성 자료입니다. 초록에는 임상의 판독 연구나 환자 결과가 없습니다.",
+  "check": "검색 대상 판독문을 다른 기관으로 바꿨을 때 비정상 소견 기술이 유지되는가, 정상 문구로 수렴하는가?"
+}
