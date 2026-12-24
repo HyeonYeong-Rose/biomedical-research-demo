@@ -1,0 +1,15 @@
+{
+  "id": "vimed-rad-vietnamese-benchmark",
+  "title": "Unifying Medical Vision-Language Learning Across Imaging Modalities in Vietnamese: A Multimodal Dataset and Benchmark",
+  "authors": ["Ngoc Trinh Pham", "Trung Kien Pham", "The Quan Nguyen", "Vu Do Dang", "Vu Minh Duy Nguyen", "Thanh Trung Nguyen", "Dac Thai Nguyen", "Trung Thanh Nguyen", "Phi Le Nguyen"],
+  "venue": "ICLR",
+  "year": 2026,
+  "source": "arXiv",
+  "url": "http://arxiv.org/abs/2612.32104v1",
+  "abstract": "Medical report generation has advanced rapidly with Vision-Language Models (VLMs), yet progress remains constrained by the scarcity of high-quality paired medical image-report data, particularly for low-resource languages. Existing datasets are largely modality-specific, covering X-ray, CT, or MRI individually rather than jointly, while PET/CT remains underrepresented. Many are also assembled from figure screenshots rather than native DICOM studies from routine clinical practice, limiting their clinical fidelity. To address these limitations, we introduce ViMed-Rad, a large-scale multimodal radiology dataset jointly covering four imaging modalities: X-ray, CT, MRI, and PET/CT. ViMed-Rad comprises 93,781 clinical studies paired with Vietnamese reports authored by radiologists, including 62,148 X-ray, 13,247 CT, 12,010 MRI, and 6,376 whole-body PET/CT studies. All studies are native DICOM acquisitions exported from hospital PACS archives, retaining acquisition metadata and spanning diverse anatomical regions and imaging protocols. Building on ViMed-Rad, we establish ViMed-Bench, a unified benchmark coupling clinical report generation and report-grounded VQA with a framework integrating modality-specific visual representations into a shared language generation space, so a single model serves all four modalities. Benchmarking existing medical VLMs reveals substantial performance gaps across imaging types, particularly for underrepresented modalities, and consistent degradation when reports are generated in Vietnamese. Experiments show the proposed framework accommodates heterogeneous planar, volumetric, and functional-anatomical imaging within one model, outperforming baselines across all four modalities while retaining most of the accuracy of modality-specific counterparts, providing a scalable foundation for multi-modality medical VLMs.",
+  "axes": ["비영어 판독문", "판독문 정합"],
+  "takeaway": "기존 의료 시각-언어 모델은 베트남어 판독문을 생성할 때 일관되게 성능이 떨어진다고 보고합니다.",
+  "relevance": "우리 코호트는 흉부 X선 272건 모두에 한글이 포함된 판독문이 있습니다. 영어 중심 모델을 그대로 적용할 때 생길 수 있는 언어별 성능 저하를 점검하는 데 참고할 수 있습니다.",
+  "caveat": "베트남어 결과이므로 한국어에서의 저하 정도는 알 수 없습니다. 우리 데이터는 합성 흉부 X선뿐이라 CT·MRI·PET/CT 결과는 확인할 수 없습니다.",
+  "check": "흉부 X선에서 영어 대비 베트남어 판독문의 임상 소견 정확도가 얼마나 떨어지는지 확인해 보십시오."
+}
