@@ -1,0 +1,15 @@
+{
+  "id": "final-fine-grained-alignment",
+  "title": "FinAl: Fine-grained Alignment for Detail-Preserving Medical Vision-Language Pretraining",
+  "authors": ["Jongsu Youn", "Dongyoung Lee", "JaeHyeong Bae", "Sang-Il Choi", "Sangtae Choi", "Dae Ung Jo", "Jongwon Choi"],
+  "venue": "NeurIPS",
+  "year": 2026,
+  "source": "arXiv",
+  "url": "http://arxiv.org/abs/2612.08819v1",
+  "abstract": "We present FinAl, a medical vision-language pretraining (VLP) framework for preserving fine-grained clinical information such as disease severity. Hard one-hot image-report supervision does not explicitly encode graded relationships among clinically related non-paired samples. FinAl converts within-batch similarity rankings of structured radiology reports into soft targets for global image-text alignment, assigning graded target probabilities to non-paired samples without requiring severity annotations during pretraining. We combine this objective with local alignment and adapt the global prediction temperature according to disagreement between image-image and report-report similarity rankings. In zero-shot severity grading on EdemaSeverity and three CAD-Chest subsets, FinAl achieves the lowest mean absolute error and highest quadratic weighted kappa among the compared models. FinAl also shows gains in severity-aware retrieval and frozen-encoder linear probing while remaining competitive on category-level retrieval.",
+  "axes": ["판독문 정합"],
+  "takeaway": "판독문 간 유사도를 연성 정답으로 쓰면 중증도 주석 없이도 흉부 질환의 중증도 구분이 비교 모델보다 나아진다고 보고합니다.",
+  "relevance": "우리 코호트는 영상과 판독문이 272건 모두 짝지어져 있고 흉수 소견이 33건입니다. 소견 유무를 넘어 정도를 구분하는 평가를 설계할 때 참고할 수 있습니다.",
+  "caveat": "우리 데이터의 소견 라벨에는 중증도 등급이 없어 중증도 판별 성능은 직접 확인할 수 없습니다.",
+  "check": "영어 구조화 판독문에 의존하는 유사도 순위를 한국어 판독문에도 적용할 수 있는지 확인해 보십시오."
+}
