@@ -1,0 +1,15 @@
+{
+  "id": "multimodal-persistent-fever-prediction",
+  "title": "Development and clinical validation of a multimodal AI framework to predict persistent fever during antibiotic therapy in hospitalized patients with cancer",
+  "authors": ["Gernot Pucher", "Kevin Kopp", "Aman Deep", "Anna-Maria Stark", "Marcel Wiesweg", "Martin Schuler", "Felix Nensa", "Hans Christian Reinhardt", "Jens Kleesiek", "Christopher Martin Sauer"],
+  "venue": "Nature Communications",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41467-026-79499-1",
+  "abstract": "Among hospitalized cancer patients, persistent fever despite intravenous antibiotics often triggers treatment escalation and additional diagnostics. Earlier identification of patients at low risk for ongoing fever could support more selective decision-making. We developed and compared multimodal AI frameworks to predict persistent fever at the 48-72-hour reassessment window. Models integrated structured variables, time-series, notes, and chest imaging. Models were developed in a University Hospital Essen cohort and evaluated using holdout validation, two pooled regional hospitals, and MIMIC-IV ICU. A feature-level tabularized multimodal TabPFN model showed consistent discrimination, with AUC 0.84 (95% CI, 0.81-0.86) in cross-validation, 0.82 (95% CI, 0.77-0.87) in holdout validation, and 0.78 (95% CI, 0.74-0.81) in MIMIC-IV; other multimodal strategies showed comparable but more variable performance. Performance was primarily driven by temperature dynamics, while chest-radiograph imaging provided no incremental predictive value. In a clinician validation study, the multimodal model outperformed clinicians (Trial 1 balanced accuracy: 0.77 vs 0.60; Trial 2: 0.79 vs 0.57), while clinician balanced accuracy reached 0.71 (95% CI 0.67-0.75) in the AI-assisted condition, suggesting potential benefit of AI support. Overall, multimodal AI demonstrates potential to support 48-hour antibiotic reassessment and stewardship-oriented decision-making, although further prospective studies are needed.",
+  "axes": ["다중모달 추가 가치", "외부 검증"],
+  "takeaway": "암 입원환자의 지속 발열 예측에서 다중모달 모델은 외부 코호트에서도 판별력을 보였지만, 흉부 X선은 추가 예측 가치가 없었다고 보고합니다.",
+  "relevance": "우리 코호트는 흉부 X선 272건 모두에 판독문과 임상 정보가 있고, 입원 74건과 5개 기관 자료가 있습니다. 영상이 임상 정보에 더해 실제로 기여하는지 따로 검증해야 한다는 설계 참고가 됩니다.",
+  "caveat": "우리 데이터의 조회 가능한 항목에는 체온 시계열, 항생제 투여, 발열 결과가 없고 암 환자 여부도 확인되지 않아 예측 성능을 재현할 수 없습니다.",
+  "check": "흉부 영상의 추가 가치를 어떤 모달리티 제거 분석으로 평가했고, 감염이 의심되는 하위군에서도 결과가 같았는지 확인해 보십시오."
+}
