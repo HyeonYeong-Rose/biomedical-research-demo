@@ -1,0 +1,15 @@
+{
+  "id": "clinical-text-priors-multimodal-llm-ultrasound",
+  "title": "Clinical textual priors shift ultrasound interpretations and suppress expressed uncertainty in multimodal large language models",
+  "authors": ["Ao Liu", "Weizao Wu", "Ran Huang", "Dean Ta", "Xin Ma"],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03609-y",
+  "abstract": "Clinical text may alter multimodal large language model interpretation of unchanged ultrasound images. We evaluated 780 BUSI breast images and 375 CAMUS cardiac frames. The GPT analysis comprised 11 conditions and 12,705 outputs referenced to an image-emphasis comparator; an instruction-matched neutral comparator was evaluated only in the DeepSeek replication. In GPT, weak and strong reassuring priors changed 36.7% and 55.9% of BUSI labels, while weak and strong alarm priors changed 21.0% and 54.2%. Both authority conditions converted uncertain CAMUS outputs to definite labels in 99.5% of all frames, without ensuring correctness. Against matched neutral, DeepSeek strong reassuring and alarm cues changed 30.6% and 80.4% of BUSI labels and 65.1% and 82.1% of CAMUS labels. Three-call agreement was 88.3%–100.0%, and none of 16 direct-target effects reversed across three wordings. CAMUS measured expressed uncertainty or abstention without estimating calibrated uncertainty. These controlled findings do not establish inappropriate use of accurate clinical context. Evaluation should assess sensitivity to accompanying text and preservation of expressed uncertainty or abstention alongside diagnostic accuracy.",
+  "axes": ["임상 텍스트 의존성", "판독 보조 안전성"],
+  "takeaway": "영상이 같아도 함께 제시한 임상 문구에 따라 다중모달 LLM의 초음파 판독 라벨이 크게 바뀌고, 불확실하다는 표현이 사라질 수 있다고 보고합니다.",
+  "relevance": "우리 코호트는 흉부 X선 272건 모두에 임상 정보와 판독문이 있고, 정상 145건과 이상 소견 127건이 함께 있습니다. 같은 영상에 안심 문구와 경고 문구를 바꿔 넣어 판독이 흔들리는지 시험하는 설계를 적용해 볼 수 있습니다.",
+  "caveat": "초음파 연구이므로 흉부 X선에서 같은 크기의 영향이 나타나는지는 알 수 없습니다. 마스킹 뷰에서는 영상 파일 정보가 가려져 있어 영상 입력 실험에는 별도 승인이 필요합니다.",
+  "check": "정확한 임상 정보가 판독을 올바르게 바꾼 경우와 잘못 이끈 경우를 어떻게 구분했는지 확인해 보십시오."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "renal-ultrasound-vlm-report-generation",
+  "title": "A grounded vision–language framework for lesion localization and report generation in renal ultrasound",
+  "authors": ["Bangxin Xiao", "Yuhua Mei", "Wenying Yu", "Quanhao He", "Xiang Peng", "Hongjian Liu", "Xin Yang", "Zongjie Wei", "Weiyang He", "Mingzhao Xiao", "Yingjie Xv"],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03531-3",
+  "abstract": "We aimed to develop a vision–language model framework (KU-VL; KU = Kidney Ultrasound) for lesion localization and report generation in renal ultrasound. A total of 10,562 patients with paired ultrasound images and reports from four medical centers were included. KU-VL was built on Qwen3-VL using a two-stage sequential fine-tuning strategy and a localization-first, generation-second serial inference pipeline. The framework was trained on 10,229 images from one institution and externally validated on 2197 images from three independent cohorts. For lesion localization, the framework achieved macro-averaged F1-scores of 0.733–0.775 and macro balanced accuracy of 0.847–0.869 across the external cohorts (per-category estimates with 95% confidence intervals). For report generation, it attained BLEU-4 of 0.29–0.31 and ROUGE-L of 0.50–0.51, with substantially higher entity-level clinical factuality than KU-VLR-only ablation. In the randomized within-reader crossover study, AI assistance was associated with higher case-level diagnostic accuracy in all three readers (0.735–0.795 → 0.875–0.920) and 79% shorter reading time. KU-VL shows promise as an assistive tool for renal ultrasound interpretation and reporting, with outputs requiring expert verification.",
+  "axes": ["외부 검증", "판독 보조 안전성"],
+  "takeaway": "병변 위치를 먼저 찾고 판독문을 생성하는 신장 초음파 모델이 외부 코호트에서 검증되었고, 판독자 연구에서 정확도 향상 및 판독 시간 단축과 연관되었다고 보고합니다.",
+  "relevance": "우리 코호트는 5개 기관의 흉부 X선 272건에 판독문이 모두 있어, 기관을 나눈 판독문 생성 평가를 설계할 때 참고할 수 있습니다. 장기와 검사 방식이 달라 결과가 아닌 평가 설계를 빌려오는 용도입니다.",
+  "caveat": "우리 조회 항목에는 병변 위치 표시가 없고 규모도 훨씬 작아, 위치 추정 성능이나 판독자 정확도 향상을 재현할 수 없습니다.",
+  "check": "판독자 연구의 증례 구성과 휴지 기간, 그리고 AI가 틀렸을 때 판독자가 따라간 비율을 보고했는지 확인해 보십시오."
+}
