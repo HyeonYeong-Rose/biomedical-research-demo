@@ -1,0 +1,15 @@
+{
+  "id": "medical-imaging-drift-monitoring",
+  "title": "Scalable drift monitoring in medical imaging AI",
+  "authors": ["Jameson Merkow", "Felix J. Dorfner", "Xiyu Yang", "Alexander Ersoy", "Giridhar Dasegowda", "Mannudeep K. Kalra", "Matthew P. Lungren", "Christopher P. Bridge", "Ivan Tarapov"],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03301-1",
+  "abstract": "The integration of artificial intelligence (AI) into clinical medical imaging has advanced diagnostics but also poses challenges in maintaining long-term reliability as input data change. To address this, we present MMC+, a modular framework for scalable drift monitoring that builds on our CheXstray framework for real-time drift detection using multi-modal data concordance (MMC). MMC+ provides a flexible architecture that enables cost-effective continuous performance monitoring in real-world healthcare settings. The framework’s capabilities include aggregating information from multiple data streams using statistical tests or distance metrics, leveraging foundation model embeddings to remove the need for site-specific encoder training, and quantifying uncertainty to better communicate drift significance. Validated with data from Massachusetts General Hospital during the COVID-19 pandemic, MMC+ effectively detects significant data shifts that correlate with performance changes and indicates when AI systems may deviate from acceptable performance bounds. The code for MMC+ is publicly available (Link: https://github.com/FJDorfner/MedImaging-ModelDriftMonitoring/tree/MMC_plus ), promoting broader adoption of AI solutions in clinical settings. Our framework significantly advances drift detection while promoting transparency and collaboration in clinical AI research.",
+  "axes": ["기관 간 일반화", "임상 적용 신뢰성"],
+  "takeaway": "파운데이션 모델 임베딩과 여러 데이터 흐름을 결합한 감시 체계가, 성능 변화와 연관된 데이터 분포 변화를 탐지할 수 있다고 주장합니다.",
+  "relevance": "우리 코호트는 5개 기관(기관당 48–62건)에 걸쳐 있고, 기관별 AP 촬영 비율과 정상 소견 비율이 서로 다릅니다. 픽셀 간격도 6종이어서, 기관·촬영 조건에 따른 분포 차이를 감시하는 방법을 시험해 볼 수 있습니다.",
+  "caveat": "우리 데이터는 합성 데이터이고 AI 모델의 성능 기록을 확인하지 않아, 탐지된 분포 변화가 실제 성능 저하로 이어지는지는 확인할 수 없습니다.",
+  "check": "기관당 50–60건 정도의 작은 표본에서도 분포 변화를 불확실성 범위와 함께 안정적으로 탐지할 수 있습니까?"
+}
