@@ -1,0 +1,15 @@
+{
+  "id": "medisyn-text-guided-image-synthesis",
+  "title": "A generalist model for diverse text-guided medical image synthesis",
+  "authors": ["Joseph Cho", "Mrudang Mathur", "Cyril Zakka", "Dhamanpreet Kaur", "Matthew M. Leipzig", "Kelly C. Higa", "Alex R. Dalal", "Aravind Krishnan", "Eubee Koo", "Karen M. Wai", "Cindy S. Zhao", "Akshay Sanjay Chaudhari"],
+  "venue": "npj Digital Medicine",
+  "year": 2026,
+  "source": "OpenAlex",
+  "url": "https://doi.org/10.1038/s41746-026-03381-z",
+  "abstract": "Deep learning requires extensive data to achieve robust performance. However, data availability is often restricted in medicine due to patient privacy concerns. Synthetic data from medical image generative models present a possible solution to these challenges. Unfortunately, many models are often task-specific or trained on private datasets, limiting scalability and reproducibility. To address this, we introduce MediSyn: an open-access, generalist, text-guided latent diffusion model. MediSyn can generate images across 6 medical specialties and 10 imaging modalities, while being trained exclusively on public data. Our study provides several key contributions using MediSyn. First, we demonstrate that a generalist model can generate images of comparable quality to task-specific models across multiple specialties. Second, we show that this generalist approach is more computationally efficient than a suite of task-specific models. Third, we establish that a generalist model can produce realistic, text-aligned images across visually and medically distinct modalities. Fourth, we empirically demonstrate that these synthetic images are visually distinct from real images used in training. Finally, we show that a generalist model can produce images that improve classifier performance in data-limited settings across multiple specialties. Altogether, our findings highlight the potential of generalist image generative models to accelerate medical algorithmic research and development.",
+  "axes": ["합성 데이터 활용", "희소 소견 보강"],
+  "takeaway": "공개 데이터만으로 학습한 범용 텍스트 기반 생성 모델이 만든 합성 영상이, 데이터가 부족한 상황에서 분류기 성능을 높일 수 있다고 주장합니다.",
+  "relevance": "우리 코호트의 흉부 X선 272건은 모두 합성 데이터로 표시되어 있고, 폐렴 3건, 종괴 2건, 탈장 2건처럼 드문 소견이 있습니다. 합성 영상의 품질 평가와 희소 소견 보강 방법을 검토할 때 참고할 수 있습니다.",
+  "caveat": "우리 영상이 어떤 방식으로 생성되었는지 확인하지 않았습니다. 합성 데이터만으로는 실제 환자 영상에서의 성능 향상을 검증할 수 없습니다.",
+  "check": "흉부 X선에서 소견별 분류 성능 향상은 어느 정도였고, 외부의 실제 영상에서 평가했습니까?"
+}
